@@ -6,7 +6,7 @@ import "./App.css";
 
 const App = () => {
   return (
-    <div>
+    <div className="app">
       <Header />
       <main>
         <Title />
@@ -16,6 +16,5 @@ const App = () => {
     </div>
   );
 };
-
 // Export the App component
 export default App;

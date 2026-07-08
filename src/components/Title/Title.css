@@ -1,0 +1,14 @@
+.title-section{
+  text-align: center;
+  margin: 1.25rem 0; /* 20px = 1.25rem */ 
+}
+
+.title-section h1{
+  fontsize: 1.75rem;
+  color: #262637;
+  border-bottom: 0.125rem solid #2cdeb6;
+  display: inline-block;
+  padding: 0.625rem;
+  margin:0;
+}
+
