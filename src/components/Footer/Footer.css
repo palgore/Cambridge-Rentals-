@@ -1,0 +1,37 @@
+.footer{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  /* Set the background color */
+  background-color: #262637;
+  /* Use white text for contrast  */
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  padding: 0.625rem
+  ;
+}
+
+.message {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon{
+  margin-right: 0.5rem;
+  colo: #2cdeb6;
+}
+
+.footer .status{
+  font-weight: bold;
+}
+.footer .status.open{
+  color: #2cdeb6;
+}
+
+.footer .status.closed{
+  color: #dc3545;
+}
