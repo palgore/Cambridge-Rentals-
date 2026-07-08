@@ -21,10 +21,7 @@ const Footer = () => {
   const openElement = (
     <>
       {/* Flex container for the "open" status message */}
-      <div
-        className="message 
-        "
-      >
+      <div className="message">
         {/* Display the icon  */}
         <Clock className="icon" />
         {/* Display the open status message  */}
